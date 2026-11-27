@@ -1,0 +1,13 @@
+resource_id,resource_type,average_cpu_utilization,average_memory_utilization,average_network_utilization,active_hours,total_hours
+i-dev-web,EC2,8,20,5,720,720
+i-test-api,EC2,12,25,7,720,720
+i-stage-web,EC2,28,40,15,720,720
+i-prod-api,EC2,62,68,35,720,720
+vol-dev-old,EBS,0,0,0,0,720
+vol-overprod,EBS,5,0,2,720,720
+s3-acme-app,S3,0,0,4,720,720
+nat-dev,NAT Gateway,0,0,8,720,720
+alb-unused,Application Load Balancer,0,0,1,720,720
+eks-dev,ELASTIC_KUBERNETES,10,18,8,720,720
+eks-prod,ELASTIC_KUBERNETES,35,42,25,720,720
+data-transfer,Data Transfer,0,0,15,720,720

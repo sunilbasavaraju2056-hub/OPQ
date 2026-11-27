@@ -1,0 +1,11 @@
+name: Legacy Build
+on: [push]
+permissions:
+  contents: write
+  actions: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python application/app.py

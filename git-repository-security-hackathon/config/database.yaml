@@ -1,0 +1,4 @@
+database:
+  host: localhost
+  user: demo_user
+  password: env_requested

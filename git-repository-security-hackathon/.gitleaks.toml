@@ -1,0 +1,31 @@
+title = "Hackathon synthetic secret patterns"
+
+[[rules]]
+id = "synthetic-aws-access-key"
+description = "Synthetic AWS access key from the exercise"
+regex = '''AKIAIOSFODNN7EXAMPL'''
+keywords = ["AKIAIOSFODNN7EXAMPL"]
+
+[[rules]]
+id = "synthetic-aws-secret"
+description = "Synthetic AWS secret key from the exercise"
+regex = '''wJalrXUtnFEMI/SYNTHETIC/NOT-A-REAL-KEY'''
+keywords = ["SYNTHETIC"]
+
+[[rules]]
+id = "synthetic-api-token"
+description = "Synthetic API token from the exercise"
+regex = '''ghp_[A-Za-z0-9]*SYNTHETIC[A-Za-z0-9]*'''
+keywords = ["ghp_", "SYNTHETIC"]
+
+[[rules]]
+id = "synthetic-database-password"
+description = "Synthetic database password from the exercise"
+regex = '''DUMMY_GIT_DB_PASSWORD'''
+keywords = ["DUMMY_GIT_DB_PASSWORD"]
+
+[[rules]]
+id = "synthetic-private-key"
+description = "Synthetic private key marker from the exercise"
+regex = '''BEGIN SYNTHETIC TEST PRIVATE KEY'''
+keywords = ["SYNTHETIC TEST PRIVATE KEY"]

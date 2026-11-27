@@ -1,0 +1,13 @@
+resource_id,resource_type,environment,instance_type,storage_size,status,monthly_cost,tags
+i-dev-web,EC2,development,m5.2xlarge,100,active,120.00,environment=development
+i-test-api,EC2,testing,c5.2xlarge,100,active,96.00,environment=testing
+i-stage-web,EC2,staging,m5.xlarge,100,active,180.00,none
+i-prod-api,EC2,production,m5.2xlarge,100,active,320.00,environment=production;owner=platform
+vol-dev-old,EBS,development,gp3,500,unattached,45.00,none
+vol-overprod,EBS,production,io1,2000,attached,120.00,environment=production
+s3-acme-app,S3,production,standard,5000,active,150.00,environment=production
+nat-dev,NAT Gateway,development,managed,0,active,74.00,none
+alb-unused,Application Load Balancer,staging,application,0,active,35.00,none
+eks-dev,ELASTIC_KUBERNETES,development,cluster,0,active,65.00,environment=development
+eks-prod,ELASTIC_KUBERNETES,production,cluster,0,active,100.00,environment=production
+data-transfer,Data Transfer,shared,not-applicable,0,active,100.00,environment=shared

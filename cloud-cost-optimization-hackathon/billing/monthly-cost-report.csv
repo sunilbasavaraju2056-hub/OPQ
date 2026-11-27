@@ -1,0 +1,13 @@
+billing_period,resource_id,resource_type,environment,region,monthly_cost,currency
+2026-11,i-dev-web,EC2,development,us-east-1,120.00,USD
+2026-11,i-test-api,EC2,testing,us-east-1,96.00,USD
+2026-11,i-stage-web,EC2,staging,us-east-1,180.00,USD
+2026-11,i-prod-api,EC2,production,us-east-1,320.00,USD
+2026-11,vol-dev-old,EBS,development,us-east-1,45.00,USD
+2026-11,vol-overprod,EBS,production,us-east-1,120.00,USD
+2026-11,s3-acme-app,S3,production,us-east-1,150.00,USD
+2026-11,nat-dev,NAT Gateway,development,us-east-1,74.00,USD
+2026-11,alb-unused,Application Load Balancer,staging,us-east-1,35.00,USD
+2026-11,eks-dev,ELASTIC_KUBERNETES,development,us-east-1,65.00,USD
+2026-11,eks-prod,ELASTIC_KUBERNETES,production,us-east-1,100.00,USD
+2026-11,data-transfer,Data Transfer,shared,global,100.00,USD

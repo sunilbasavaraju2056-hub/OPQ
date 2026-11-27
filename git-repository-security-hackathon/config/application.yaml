@@ -1,0 +1,5 @@
+application:
+  environment: production
+  debug: true
+  aws_access_key_id: AKIAIOSFODNN7EXAMPL
+  aws_secret_access_key: wJalrXUtnFEMI/SYNTHETIC/NOT-A-REAL-KEY

@@ -1,0 +1,57 @@
+name: Build and Deploy
+
+on:
+  push:
+    branches: [broken]
+  pull_request:
+    branches: [broken]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run tests
+        run: python -m pytest tests-do-not-exist
+
+  build:
+    needs: tests
+    runs-on: ubuntu-latest
+    env:
+      APP_ENV: missing-at-build
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r application/requirements.txt
+      - name: Build Docker image
+        working-directory: wrong-directory
+        run: docker build -t hackathon-app:${{ github.sha }} .
+      - name: Generate artifact
+        run: python -m zipfile -c artifact/application.zip missing-directory
+      - name: Publish artifact
+        uses: actions/upload-artifact@v4.6.2
+        with:
+          name: application-artifact
+          path: artifact/does-not-exist.zip
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      APP_ENV: local
+      APP_PORT: "5000"
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Start deployment
+        run: docker run -d --name hackathon-app -p 5001:5000 hackathon-app:${{ github.sha }}

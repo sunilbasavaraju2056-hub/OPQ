@@ -1,0 +1,8 @@
+service_name,monthly_cost,percentage_of_total,environment
+EC2,716.00,51.76,all
+EBS,165.00,11.93,all
+S3,150.00,10.84,production
+NAT Gateway,74.00,5.35,development
+Application Load Balancer,35.00,2.53,staging
+Elastic Kubernetes Service,165.00,11.93,all
+Data Transfer,100.00,7.23,shared

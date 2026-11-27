@@ -1,0 +1,32 @@
+name: Terraform Security
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static-analysis:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: hashicorp/setup-terraform@v3.1.2
+        with:
+          terraform_version: 1.9.8
+      - run: terraform -chdir=terraform fmt -check -recursive
+      - run: terraform -chdir=terraform init -backend=false
+      - run: terraform -chdir=terraform validate
+      - run: pip install checkov==3.2.399
+      - run: checkov -d terraform --output json --output-file-path reports || true
+      - uses: aquasecurity/trivy-action@0.33.1
+        with:
+          scan-type: config
+          scan-ref: terraform
+          format: sarif
+          exit-code: '1'
+          severity: 'CRITICAL,HIGH'
+      - uses: actions/upload-artifact@v4.6.2
+        if: always()
+        with:
+          name: terraform-security-results
+          path: reports/
