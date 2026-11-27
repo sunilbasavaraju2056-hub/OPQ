@@ -2,7 +2,7 @@
 
 ## Participant Agenda • Mission Booklet
 
-**Six hands-on challenges**  |  **Local, safe, and credential-free**  |  **Team-based problem solving**
+**Seven hands-on challenges**  |  **Local, safe, and credential-free**  |  **Team-based problem solving**
 
 ### Welcome
 
@@ -140,6 +140,32 @@ Organizations are under pressure to deliver software faster, operate securely, c
 **Tools:** GitHub/GitLab/Bitbucket, SonarQube, Semgrep, Gitleaks, Docker, Trivy, Terraform, artifact registries, Kubernetes/Argo CD, OWASP ZAP, and observability tools
 
 **Important:** This is an architecture and design challenge only. Do not write pipeline implementation files, scripts, Jenkinsfiles, or application code.
+
+---
+
+## Challenge 7 — Build an AI-Powered DevOps Strategy
+
+**Repository:** `OPQ/ai-powered-devops`
+
+**Mission briefing:** A mature DevOps organization wants AI to investigate failures, correlate telemetry, propose fixes, automate safe operations, and accelerate incident resolution without giving an AI uncontrolled production access.
+
+**Problem:** Design an end-to-end AI integration strategy across CI/CD, code and security, infrastructure, monitoring, incidents, and remediation. Explain data collection, root-cause analysis, correction generation, validation, human approval, verification, rollback, audit, and governance.
+
+**Your solution should include:**
+
+- AI-powered DevOps architecture diagram
+- Tool, model, and integration selections
+- CI/CD, security, infrastructure, and incident workflows
+- A matrix of advisory, approval-required, and restricted actions
+- Human governance and access-control design
+- Validation, verification, rollback, and feedback mechanisms
+- Expected business benefits and operational risks
+
+**Tools:** GitHub/GitLab/Bitbucket, CI/CD platforms, Semgrep, Gitleaks, Trivy, Terraform tools, Kubernetes, monitoring and observability platforms, an AI model or agent platform, and secure connector infrastructure
+
+**Important:** This is a strategy and architecture challenge. Do not implement a production AI platform or write executable pipeline remediation code.
+
+**Flow reference:** Use `OPQ/REPOSITORY_FLOW_DIAGRAMS.md` for a visual flow of this challenge and all other repositories.
 
 # Participant Flow
 
