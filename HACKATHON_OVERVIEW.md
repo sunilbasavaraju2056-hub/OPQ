@@ -2,7 +2,7 @@
 
 ## Participant Agenda • Mission Booklet
 
-**Five hands-on challenges**  |  **Local, safe, and credential-free**  |  **Team-based problem solving**
+**Six hands-on challenges**  |  **Local, safe, and credential-free**  |  **Team-based problem solving**
 
 ### Welcome
 
@@ -119,6 +119,27 @@ Organizations are under pressure to deliver software faster, operate securely, c
 **Important:** The pricing data is simulated. Do not provision infrastructure or treat the estimates as actual AWS pricing.
 
 ---
+
+## Challenge 6 — Design an End-to-End DevSecOps Pipeline
+
+**Repository:** `OPQ/end-to-end-devsecops-pipeline`
+
+**Mission briefing:** The organization wants to replace manual development, testing, and deployment coordination with a standardized, secure, and reliable software-delivery lifecycle.
+
+**Problem:** Produce a complete architecture from developer commit through production deployment and monitoring. Explain quality, security, build, container, artifact, infrastructure, deployment, approval, rollback, and observability responsibilities for every stage.
+
+**Your solution should include:**
+
+- One complete end-to-end architecture diagram
+- Stage-by-stage inputs, outputs, responsibilities, checks, tools, and failures
+- Security and quality gates
+- Immutable artifact promotion and environment approvals
+- Production deployment and rollback strategy
+- Monitoring, feedback, and recovery flow
+
+**Tools:** GitHub/GitLab/Bitbucket, SonarQube, Semgrep, Gitleaks, Docker, Trivy, Terraform, artifact registries, Kubernetes/Argo CD, OWASP ZAP, and observability tools
+
+**Important:** This is an architecture and design challenge only. Do not write pipeline implementation files, scripts, Jenkinsfiles, or application code.
 
 # Participant Flow
 
